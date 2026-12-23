@@ -1,0 +1,7 @@
+processor,region,domesticPct,fixedFee,currency,intlCardSurchargePct,fxConversionPct
+"Stripe Standard US",US,2.9,0.3,USD,1.5,1
+"Stripe Standard EEA",EU,1.5,0.25,EUR,1.75,2
+"Shopify Payments Basic US",US,2.9,0.3,USD,1,1.5
+"Shopify Payments Advanced US",US,2.5,0.3,USD,1,1.5
+"PayPal Standard Checkout US",US,3.49,0.49,USD,1.5,3
+"PayPal Standard Checkout EU",EU,2.99,0.35,EUR,1.99,3

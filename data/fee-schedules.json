@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "2026.1",
+  "source": "https://feestacklab.com/",
+  "updatedAt": "2026-12-23",
+  "schedules": [
+    {
+      "processor": "Stripe Standard US",
+      "region": "US",
+      "domesticPct": 2.9,
+      "fixedFee": 0.3,
+      "currency": "USD",
+      "intlCardSurchargePct": 1.5,
+      "fxConversionPct": 1
+    },
+    {
+      "processor": "Stripe Standard EEA",
+      "region": "EU",
+      "domesticPct": 1.5,
+      "fixedFee": 0.25,
+      "currency": "EUR",
+      "intlCardSurchargePct": 1.75,
+      "fxConversionPct": 2
+    },
+    {
+      "processor": "Shopify Payments Basic US",
+      "region": "US",
+      "domesticPct": 2.9,
+      "fixedFee": 0.3,
+      "currency": "USD",
+      "intlCardSurchargePct": 1,
+      "fxConversionPct": 1.5
+    },
+    {
+      "processor": "Shopify Payments Advanced US",
+      "region": "US",
+      "domesticPct": 2.5,
+      "fixedFee": 0.3,
+      "currency": "USD",
+      "intlCardSurchargePct": 1,
+      "fxConversionPct": 1.5
+    },
+    {
+      "processor": "PayPal Standard Checkout US",
+      "region": "US",
+      "domesticPct": 3.49,
+      "fixedFee": 0.49,
+      "currency": "USD",
+      "intlCardSurchargePct": 1.5,
+      "fxConversionPct": 3
+    },
+    {
+      "processor": "PayPal Standard Checkout EU",
+      "region": "EU",
+      "domesticPct": 2.99,
+      "fixedFee": 0.35,
+      "currency": "EUR",
+      "intlCardSurchargePct": 1.99,
+      "fxConversionPct": 3
+    }
+  ]
+}
