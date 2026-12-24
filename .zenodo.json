@@ -1,0 +1,34 @@
+{
+  "title": "E-Commerce & SaaS Payment Processing Fee Schedules Dataset (2026)",
+  "description": "CC0-1.0 open-data 2026 reference table comparing Stripe, Shopify Payments, PayPal, WooCommerce, and cross-border FX payment processing fee schedules in JSON and CSV. Companion dataset for FeeStackLab (https://feestacklab.com/).",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "CC0-1.0",
+  "creators": [
+    {
+      "name": "Zigha, Ibrahim"
+    }
+  ],
+  "keywords": [
+    "payments",
+    "ecommerce",
+    "fintech",
+    "stripe",
+    "shopify",
+    "paypal",
+    "open-data",
+    "cc0"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://feestacklab.com/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://feestacklab.com/llms.txt",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
